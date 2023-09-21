@@ -252,6 +252,7 @@ if (e.target.classList.contains("menu-edit-button")) {
 ---
 
 document.querySelector(): 엘리먼트 찾기
+
 addEventListener(): 이벤트 받기
 
 classList.contains(): 해당 요소 클래스의 유무를 확인하여 true 또는 false로 구분
