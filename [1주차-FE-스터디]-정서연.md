@@ -41,7 +41,7 @@ TODO 메뉴 삭제
 
 폼 태그 동작방법
 
-![Untitled](%5B2023%2009%2021%5D%20Week%201%20aa820c0f58254a20949356b0a0ddecda/Untitled.png)
+<img width="426" alt="Untitled" src="https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/assets/70580799/61117b07-cf69-46d8-bc7c-c10b7cc1c0b6">
 
 1. 폼이 있는 웹 페이지 방문
 2. 폼 내용 입력
@@ -60,13 +60,13 @@ TODO 메뉴 삭제
 
 ---
 
-![Untitled](%5B2023%2009%2021%5D%20Week%201%20aa820c0f58254a20949356b0a0ddecda/Untitled%201.png)
+<img width="448" alt="Untitled 1" src="https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/assets/70580799/2da0c1df-3714-4e8f-b9f2-dab30d277141">
 
 filter 영역에 값이 있으면 콘솔에 출력된 내용 중에 해당되는 값만 나오게 됨.
 
 → 공란으로 비워두면 console.log 값이 출력된다.
 
-![Untitled](%5B2023%2009%2021%5D%20Week%201%20aa820c0f58254a20949356b0a0ddecda/Untitled%202.png)
+<img width="446" alt="Untitled 2" src="https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/assets/70580799/74d0be98-db9e-4212-af41-af87187d5f89">
 
 log Level 설정 오류
 
@@ -136,7 +136,7 @@ $("#espresso-menu-list").addEventListener("click", (e) => {
     console.log(e.target);
 ```
 
-![Untitled](%5B2023%2009%2021%5D%20Week%201%20aa820c0f58254a20949356b0a0ddecda/Untitled%203.png)
+<img width="448" alt="Untitled 3" src="https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/assets/70580799/ee2a6a97-41ad-4f36-929f-5b2039d60cae">
 
 수정 버튼을 눌렀을 때만 console 값이 나옴
 
