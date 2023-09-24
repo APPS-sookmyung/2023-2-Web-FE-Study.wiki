@@ -3,6 +3,8 @@ Welcome to the 2023-2-Web-FE-Study wiki!
 
 ## 📒 WWL (What We Learned)
 ### 1️⃣ Week 1 
+- [정민주 1주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%5B2023.09.21%5D-Week-1-Udemy-%ED%95%84%EA%B8%B0)
+- [정서연 1주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%5B1%EC%A3%BC%EC%B0%A8-FE-%EC%8A%A4%ED%84%B0%EB%94%94%5D-%EC%A0%95%EC%84%9C%EC%97%B0)
 
 ## 🎯 Troubleshooting
 
