@@ -1,4 +1,4 @@
-# [HOME](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki) 
+# [Main](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki) 
 
 ## 📒 WWL (What We Learned)
 
