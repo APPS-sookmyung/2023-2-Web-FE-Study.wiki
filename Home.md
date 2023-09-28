@@ -7,7 +7,7 @@ Welcome to the 2023-2-Web-FE-Study wiki!
 - [정서연 1주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%5B1%EC%A3%BC%EC%B0%A8-FE-%EC%8A%A4%ED%84%B0%EB%94%94%5D-%EC%A0%95%EC%84%9C%EC%97%B0)
 
 ### 2️⃣ Week 2 
-- [정민주 2주차 정리]()
+- [정민주 2주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%EC%A0%95%EB%AF%BC%EC%A3%BC-2%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC)
 
 ## 🎯 Troubleshooting
 
