@@ -15,7 +15,7 @@
 <summary>🌱 Week 2: </summary>
 <div markdown="1">
 
-- [정민주 2주차 정리]()
+- [정민주 2주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%EC%A0%95%EB%AF%BC%EC%A3%BC-2%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC)
 </div>
 </details>
 
