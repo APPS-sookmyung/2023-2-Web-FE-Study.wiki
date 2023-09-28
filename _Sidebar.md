@@ -11,6 +11,13 @@
 
 </div>
 </details>
+<details>
+<summary>🌱 Week 1: </summary>
+<div markdown="1">
+
+- [정민주 2주차 정리]()
+</div>
+</details>
 
 ## 🎯 Troubleshooting
 
