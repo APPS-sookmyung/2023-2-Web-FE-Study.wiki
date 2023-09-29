@@ -24,4 +24,4 @@
 ## 🤝 Team Rules
 
 ## 📑 회의록
-- [2023.09.24](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-(2023%E2%80%9009%E2%80%9024))
+- [1회차 (2023.09.24)](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/1%ED%9A%8C%EC%B0%A8-(2023.09.24))
