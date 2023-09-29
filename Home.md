@@ -1,17 +1,2 @@
 Welcome to the 2023-2-Web-FE-Study wiki!
 # 🌐 Web Frontend Study
-
-## 📒 WWL (What We Learned)
-### 1️⃣ Week 1 
-- [정민주 1주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%5B2023.09.21%5D-Week-1-Udemy-%ED%95%84%EA%B8%B0)
-- [정서연 1주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%5B1%EC%A3%BC%EC%B0%A8-FE-%EC%8A%A4%ED%84%B0%EB%94%94%5D-%EC%A0%95%EC%84%9C%EC%97%B0)
-
-### 2️⃣ Week 2 
-- [정민주 2주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%EC%A0%95%EB%AF%BC%EC%A3%BC-2%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC)
-
-## 🎯 Troubleshooting
-
-## 🤝 Team Rules
-
-## 📑 회의록
-- [1회차 (2023.09.24)](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/1%ED%9A%8C%EC%B0%A8-(2023.09.24))
