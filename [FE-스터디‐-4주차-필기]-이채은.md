@@ -148,3 +148,5 @@ $ yarn add normalizr
 요즘 유행하는 기술 : GraphQL
 
 한마디 : “ 관점이 기술보다 중요하다. “  : 컴포넌트를 바라보는 방법 ! 어떤 파일이 바뀌고, 스스로의 코드 설계를 좀 더 제대로 확인해보는 경험 등이 중요함.
+
+[[[A3] 컴포넌트, 다시 생각하기](https://youtu.be/HYgKBvLr49c?feature=shared)](https://youtu.be/HYgKBvLr49c?feature=shared)
