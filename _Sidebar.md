@@ -28,7 +28,15 @@
 
 </div>
 </details>
+<details>
+<summary>🌱 Week 4: </summary>
+<div markdown="1">
 
+- [이채은 4주차 정리]()
+
+
+</div>
+</details>
 ## 🎯 Troubleshooting
 
 ## 🤝 Team Rules
