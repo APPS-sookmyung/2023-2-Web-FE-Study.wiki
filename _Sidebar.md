@@ -34,7 +34,7 @@
 <div markdown="1">
 
 - [정지원 3주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%EC%A0%95%EC%A7%80%EC%9B%90-4%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC)
-
+- [이채은 4주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%EC%9D%B4%EC%B1%84%EC%9D%80-4%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC)
 </div>
 </details>
 
