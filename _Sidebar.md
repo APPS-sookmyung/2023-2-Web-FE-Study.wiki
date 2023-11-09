@@ -37,6 +37,13 @@
 - [이채은 4주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%EC%9D%B4%EC%B1%84%EC%9D%80-4%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC)
 </div>
 </details>
+<details>
+<summary>🌱 Week 5: </summary>
+<div markdown="1">
+
+- [이채은 5주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%EC%9D%B4%EC%B1%84%EC%9D%80-4%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC)
+</div>
+</details>
 
 ## 🎯 Troubleshooting
 
