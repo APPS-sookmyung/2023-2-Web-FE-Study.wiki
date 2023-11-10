@@ -45,6 +45,7 @@
 - [이채은 5주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%5BFE-%EC%8A%A4%ED%84%B0%EB%94%94%E2%80%90-5%EC%A3%BC%EC%B0%A8-%ED%95%84%EA%B8%B0%5D-%EC%9D%B4%EC%B1%84%EC%9D%80)
 - [정지원 5주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%EC%A0%95%EC%A7%80%EC%9B%90-5%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC)
 - [정민주 5주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%EC%A0%95%EB%AF%BC%EC%A3%BC-5%EC%A3%BC%EC%B0%A8-%ED%95%84%EA%B8%B0)
+- [신진영 5주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%EC%8B%A0%EC%A7%84%EC%98%81-5%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC)
 
 </div>
 </details>
