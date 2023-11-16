@@ -5,24 +5,22 @@
 <details>
 <summary>🌱 Week 1: </summary>
 <div markdown="1">
-
 - [정민주 1주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%5B2023.09.21%5D-Week-1-Udemy-%ED%95%84%EA%B8%B0)
 - [정서연 1주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%5B1%EC%A3%BC%EC%B0%A8-FE-%EC%8A%A4%ED%84%B0%EB%94%94%5D-%EC%A0%95%EC%84%9C%EC%97%B0)
-
 </div>
 </details>
+
 <details>
 <summary>🌱 Week 2: </summary>
 <div markdown="1">
-
 - [정민주 2주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%EC%A0%95%EB%AF%BC%EC%A3%BC-2%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC)
 - [이채은 2주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%5BFE-%EC%8A%A4%ED%84%B0%EB%94%94%E2%80%90-3%EC%A3%BC%EC%B0%A8-%ED%95%84%EA%B8%B0%5D-%EC%9D%B4%EC%B1%84%EC%9D%80)
 </div>
 </details>
+
 <details>
 <summary>🌱 Week 3: </summary>
 <div markdown="1">
-
 - [류미성 3주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%EB%A5%98%EB%AF%B8%EC%84%B1-3%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC)
 - [정지원 3주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%EC%A0%95%EC%A7%80%EC%9B%90-3%EC%A3%BC%EC%B0%A8-%EC%A0%95%EB%A6%AC)
 - [이채은 3주차 정리](https://github.com/APPS-sookmyung/2023-2-Web-FE-Study/wiki/%5BFE-%EC%8A%A4%ED%84%B0%EB%94%94%E2%80%90-4%EC%A3%BC%EC%B0%A8-%ED%95%84%EA%B8%B0%5D-%EC%9D%B4%EC%B1%84%EC%9D%80)
